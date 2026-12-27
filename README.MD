@@ -51,9 +51,9 @@ Route: Chennai → Singapore, 20FT. Shipping date 15-01-2027 unless stated.
 | Manager rejects | Rejected | Pass |
 | Price snapshot | Base, fuel and THC saved with quotation | Pass |
 | Valid enquiry | Saved as Rate Found | Pass |
-| Discount -5 | Not accepted | Not run |
-| Discount 101 | Not accepted | Not run |
-| Shipping date 31-01-2027 | Rate found | Not run |
+| Discount -5 | Not accepted | Pass |
+| Discount 101 | Not accepted | Pass |
+| Shipping date 31-01-2027 | Rate found | Pass |
 
 ## Future improvements
 - Role-based login (at present anyone can approve)
